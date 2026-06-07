@@ -16,7 +16,7 @@ export default function CraftsmanshipPage() {
           className="absolute inset-0"
         >
           <Image 
-            src="/images/craftsmanship_hero_1780858641852.png" 
+            src="/images/craftsmanship_hero_1780858641852.webp" 
             alt="Crafting Aishwarya" 
             fill
             className="object-cover"
@@ -55,9 +55,9 @@ export function CraftsmanshipContent() {
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="w-full md:w-1/2 relative h-[500px]"
+              className="w-full md:w-1/2 relative h-[300px] md:h-[500px] mb-8 md:mb-0"
             >
-              <Image src="/images/wood_selection_1780859675241.png" alt="Wood Selection" fill className="object-cover" />
+              <Image src="/images/wood_selection_1780859675241.webp" alt="Wood Selection" fill className="object-cover" />
             </motion.div>
             <motion.div 
               initial={{ opacity: 0, x: 30 }}
@@ -79,9 +79,9 @@ export function CraftsmanshipContent() {
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="w-full md:w-1/2 relative h-[500px]"
+              className="w-full md:w-1/2 relative h-[300px] md:h-[500px] mb-8 md:mb-0"
             >
-              <Image src="/images/precision_joinery_1780859688016.png" alt="Joinery" fill className="object-cover" />
+              <Image src="/images/precision_joinery_1780859688016.webp" alt="Joinery" fill className="object-cover" />
             </motion.div>
             <motion.div 
               initial={{ opacity: 0, x: -30 }}

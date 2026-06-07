@@ -15,10 +15,12 @@ export default function ContactPage() {
           transition={{ duration: 1.5, ease: [0.25, 0.1, 0.25, 1] }}
           className="absolute inset-0"
         >
-          <img 
-            src="/images/contact_hero_1780858705904.png" 
-            alt="Showroom Consultation" 
-            className="absolute inset-0 w-full h-full object-cover"
+          <Image 
+            src="/images/contact_hero_1780858705904.webp" 
+            alt="Contact Us" 
+            fill
+            className="object-cover"
+            priority
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/60 to-transparent" />
         </motion.div>

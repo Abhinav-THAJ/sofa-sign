@@ -5,9 +5,9 @@ import Image from "next/image";
 import { useState, useRef } from "react";
 
 const materials = [
-  { id: "leather", name: "Italian Leather", img: "/images/italian_leather_1780859641362.png" },
-  { id: "velvet", name: "Premium Velvet", img: "/images/premium_velvet_1780859642033.png" },
-  { id: "boucle", name: "Bouclé Collection", img: "/images/boucle_fabric_1780859654510.png" },
+  { id: "leather", name: "Italian Leather", img: "/images/italian_leather_1780859641362.webp" },
+  { id: "velvet", name: "Premium Velvet", img: "/images/premium_velvet_1780859642033.webp" },
+  { id: "boucle", name: "Bouclé Collection", img: "/images/boucle_fabric_1780859654510.webp" },
 ];
 
 export default function MaterialsPage() {
@@ -23,7 +23,7 @@ export default function MaterialsPage() {
           className="absolute inset-0"
         >
           <Image 
-            src="/images/materials_hero_1780858656081.png" 
+            src="/images/materials_hero_1780858656081.webp" 
             alt="Premium Materials" 
             fill
             className="object-cover"
@@ -84,7 +84,7 @@ export function MaterialsContent() {
             ))}
           </div>
 
-          <div className="w-full lg:w-2/3 h-[600px] relative overflow-hidden rounded-sm">
+          <div className="w-full lg:w-2/3 h-[300px] md:h-[600px] relative overflow-hidden rounded-sm mt-8 lg:mt-0">
             <AnimatePresence mode="wait">
               <motion.div
                 key={activeMaterial.id}

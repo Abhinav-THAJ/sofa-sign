@@ -15,10 +15,12 @@ export default function ComfortPage() {
           transition={{ duration: 1.5, ease: [0.25, 0.1, 0.25, 1] }}
           className="absolute inset-0"
         >
-          <img 
-            src="/images/comfort_hero_1780858668527.png" 
+          <Image 
+            src="/images/comfort_hero_1780858668527.webp" 
             alt="Comfort Engineering" 
-            className="absolute inset-0 w-full h-full object-cover"
+            fill
+            className="object-cover"
+            priority
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/40 to-transparent" />
         </motion.div>
@@ -107,11 +109,12 @@ export function ComfortContent() {
             </div>
           </div>
 
-          <div className="relative h-[800px] w-full rounded-sm overflow-hidden">
-            <img 
-              src="/images/comfort_hero_1780858668527.png" 
+          <div className="relative h-[400px] md:h-[800px] w-full rounded-sm overflow-hidden mt-12 md:mt-0">
+            <Image 
+              src="/images/comfort_hero_1780858668527.webp" 
               alt="Comfort Layers" 
-              className="absolute inset-0 w-full h-full object-cover scale-110" 
+              fill
+              className="object-cover scale-110" 
             />
             <div className="absolute inset-0 bg-gradient-to-l from-transparent to-[#0A0A0C]/80" />
             

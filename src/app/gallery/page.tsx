@@ -16,10 +16,12 @@ export default function GalleryPage() {
           transition={{ duration: 1.5, ease: [0.25, 0.1, 0.25, 1] }}
           className="absolute inset-0"
         >
-          <img 
-            src="/images/gallery_hero_1780858681679.png" 
+          <Image 
+            src="/images/gallery_hero_1780858681679.webp" 
             alt="Gallery" 
-            className="absolute inset-0 w-full h-full object-cover"
+            fill
+            className="object-cover"
+            priority
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/40 to-transparent" />
         </motion.div>
@@ -43,16 +45,16 @@ export default function GalleryPage() {
 
 export function GalleryContent() {
   const galleryImages = [
-    "/images/overview_hero_1780858628512.png",
-    "/images/gallery_interior_1_1780860015627.png",
-    "/images/materials_hero_1780858656081.png",
-    "/images/gallery_interior_2_1780860033554.png",
-    "/images/craftsmanship_hero_1780858641852.png",
-    "/images/gallery_interior_3_1780860045655.png",
-    "/images/comfort_hero_1780858668527.png",
-    "/images/gallery_interior_4_1780860057510.png",
-    "/images/gallery_hero_1780858681679.png",
-    "/images/contact_hero_1780858705904.png"
+    "/images/overview_hero_1780858628512.webp",
+    "/images/gallery_interior_1_1780860015627.webp",
+    "/images/materials_hero_1780858656081.webp",
+    "/images/gallery_interior_2_1780860033554.webp",
+    "/images/craftsmanship_hero_1780858641852.webp",
+    "/images/gallery_interior_3_1780860045655.webp",
+    "/images/comfort_hero_1780858668527.webp",
+    "/images/gallery_interior_4_1780860057510.webp",
+    "/images/gallery_hero_1780858681679.webp",
+    "/images/contact_hero_1780858705904.webp"
   ];
 
   return (
@@ -69,9 +71,11 @@ export function GalleryContent() {
               transition={{ duration: 0.8, delay: (idx % 3) * 0.2 }}
               className="relative w-full overflow-hidden rounded-sm group cursor-pointer break-inside-avoid"
             >
-              <img 
+              <Image 
                 src={src} 
                 alt={`Luxury Interior ${idx + 1}`} 
+                width={1000}
+                height={1000}
                 className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-700" 
               />
               <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-500" />

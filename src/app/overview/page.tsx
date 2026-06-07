@@ -16,7 +16,7 @@ export default function OverviewPage() {
           className="absolute inset-0"
         >
           <Image 
-            src="/images/overview_hero_1780858628512.png" 
+            src="/images/overview_hero_1780858628512.webp" 
             alt="Luxury Sofa Lifestyle" 
             fill
             className="object-cover"
@@ -88,7 +88,7 @@ export function OverviewContent() {
               className="w-full md:w-1/2 relative h-[600px]"
             >
               <Image 
-                src="/images/signature_detail_1780859699671.png" 
+                src="/images/signature_detail_1780859699671.webp" 
                 alt="Signature Collection Detail" 
                 fill
                 className="object-cover rounded-sm"
@@ -108,9 +108,9 @@ export function OverviewContent() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              { title: "Sourcing", desc: "Selecting the finest sustainable materials.", img: "/images/wood_selection_1780859675241.png" },
-              { title: "Crafting", desc: "Precision joinery and structural integrity.", img: "/images/precision_joinery_1780859688016.png" },
-              { title: "Finishing", desc: "Hand-upholstered in the finest Italian fabrics.", img: "/images/signature_detail_1780859699671.png" }
+              { title: "Sourcing", desc: "Selecting the finest sustainable materials.", img: "/images/wood_selection_1780859675241.webp" },
+              { title: "Crafting", desc: "Precision joinery and structural integrity.", img: "/images/precision_joinery_1780859688016.webp" },
+              { title: "Finishing", desc: "Hand-upholstered in the finest Italian fabrics.", img: "/images/signature_detail_1780859699671.webp" }
             ].map((step, idx) => (
               <motion.div 
                 key={idx}
